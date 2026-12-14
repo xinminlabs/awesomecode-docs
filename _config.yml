@@ -9,6 +9,9 @@ topnav_title: Documentation
 site_title: Awesome Code Documentation
 # this appears in the html browser tab for the site title (seen mostly by search engines, not users)
 
+title: Awesome Code Documentation
+# used for the RSS feed title and the alternate feed link in the page head
+
 company_name: Xinmin Labs Co. Ltd
 # this appears in the footer
 
