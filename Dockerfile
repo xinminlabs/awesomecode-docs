@@ -1,10 +1,10 @@
-FROM ruby:3.4.1-alpine AS jekyll-builder
-RUN apk update && apk add build-base
+FROM ruby:4.0.10-alpine AS jekyll-builder
+RUN apk update && apk add build-base linux-headers libffi-dev
 WORKDIR /app
 COPY Gemfile* /app/
 RUN bundle install
 COPY . /app
-RUN jekyll build
+RUN bundle exec jekyll build
 
 FROM nginx:alpine
 COPY --from=jekyll-builder /app/_site /usr/share/nginx/html
